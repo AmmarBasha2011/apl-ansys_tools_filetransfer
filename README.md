@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ansys_tools_filetransfer للغة APL
 
 مكتبة ansys للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ansys`.
